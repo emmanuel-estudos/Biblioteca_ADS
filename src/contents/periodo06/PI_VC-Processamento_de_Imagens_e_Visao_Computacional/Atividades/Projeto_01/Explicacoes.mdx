@@ -27,7 +27,7 @@ def filtro_gameboy(img):
     foto_saida[:, :, 1] = cinza_equivalencia
 
     return foto_saida
-    # raise NotImplementedError
+
 
 _ = mostrar_resultado(filtro_gameboy, img_1_1)
 ```
@@ -72,7 +72,7 @@ def filtro_8bit(img, fator=8, bits=2):
 
     return saida
 
-    # raise NotImplementedError
+
 
 _ = mostrar_resultado(filtro_8bit, img_1_2)
 ```
@@ -209,7 +209,7 @@ def meme_classico(img, topo="QUANDO ESTOU NA REUNIAO", base="ESSA EH A UNICA COI
 
     return saida
 
-    # raise NotImplementedError
+
 
 _ = mostrar_resultado(meme_classico, img_2_1)
 ```
@@ -319,7 +319,7 @@ def recorte_quadrado(img, lado=512):
     img_quadrada = cv2.resize(recorte, (lado, lado), interpolation=cv2.INTER_AREA)
 
     return img_quadrada
-    # raise NotImplementedError
+
 
 
 def figurinha(img, texto="estou assim", lado=512):
@@ -374,7 +374,7 @@ def figurinha(img, texto="estou assim", lado=512):
     cv2.putText(img_bgra, texto, (tx, ty), fonte, escala, cor_branca, esp_texto, cv2.LINE_AA)
 
     return img_bgra
-    # raise NotImplementedError
+
 
 FIGURINHA = mostrar_resultado(figurinha, img_2_3)
 ```
